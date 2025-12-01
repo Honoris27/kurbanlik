@@ -27,11 +27,11 @@ import {
 // --- CONFIGURATION ---
 
 // Supabase Configuration from User Prompt
-const SUPABASE_URL = 'https://ykgndzftnniuisdkhjyn.supabase.co';
-const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrZ25kemZ0bm5pdWlzZGtoanluIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQ1NjMxMjIsImV4cCI6MjA4MDEzOTEyMn0.BiEFebU7clUqfnS0VaroOlbl8wNiQSQc3biDpq-dg7g';
+const NEXT_PUBLIC_SUPABASE_URL = 'https://ykgndzftnniuisdkhjyn.supabase.co';
+const NEXT_PUBLIC_SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrZ25kemZ0bm5pdWlzZGtoanluIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQ1NjMxMjIsImV4cCI6MjA4MDEzOTEyMn0.BiEFebU7clUqfnS0VaroOlbl8wNiQSQc3biDpq-dg7g';
 
 // Initialize Supabase
-const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+const supabase = createClient(NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY);
 
 // Initialize Gemini
 const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
